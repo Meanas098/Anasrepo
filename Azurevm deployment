@@ -1,0 +1,8 @@
+az vm create \
+  --resource-group MyResourceGroup \
+  --name MyVM \
+  --image UbuntuLTS \
+  --admin-username azureuser \
+  --authentication-type password \
+  --admin-password MySecurePassword123 \
+  --size Standard_B1s
